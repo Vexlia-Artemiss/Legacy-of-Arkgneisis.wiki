@@ -1,4 +1,5 @@
-## 2.0.0 - Legacy Reignited - Based on LoA 2.0 Dev version
+## 2.0.0 "Legacy Reignited"
+Based on LoA 2.0 Dev version
 
 ### Gameplay
 - All generation of Anarakaad (lizard people) star systems and related events should be disabled 
