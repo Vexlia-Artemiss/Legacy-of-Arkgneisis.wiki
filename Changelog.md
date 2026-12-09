@@ -1,3 +1,9 @@
+## 2.0.2 (09.12.26)
+
+- Cleaned up extra unnecessary files from mod's zip
+- Added forum thread to version checker
+- Cut down weights for ARS exports to all importing factions even more
+
 ## 2.0.0 "Legacy Reignited"
 Based on LoA 2.0 Dev version
 
